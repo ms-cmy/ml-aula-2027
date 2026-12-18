@@ -10,3 +10,8 @@ rust-toolchain*
 rustfmt.toml
 .env
 GEMINI.md
+
+# Data
+*.csv
+*.parquet
+*.json
