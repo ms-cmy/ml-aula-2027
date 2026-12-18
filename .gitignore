@@ -1,0 +1,12 @@
+# Rust
+/target
+/Cargo.toml
+/Cargo.lock
+/.cargo/
+/src/
+*.rs
+*.rs.bk
+rust-toolchain*
+rustfmt.toml
+.env
+GEMINI.md
